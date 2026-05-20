@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Command *)",
+      "PowerShell(winget install *)",
+      "PowerShell(npm install *)",
+      "PowerShell(git config *)",
+      "PowerShell(ssh-keygen *)",
+      "PowerShell(Test-NetConnection *)",
+      "PowerShell($env:Path = [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [System.Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); try { $response = Invoke-WebRequest -Uri \"https://api.github.com\" -TimeoutSec 10 -UseBasicParsing; Write-Output \"状态码: $\\($response.StatusCode\\)\" } catch { Write-Output \"连接失败: $\\($_.Exception.Message\\)\" })"
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1a1a2e;
+  color: #e0e0e0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  user-select: none;
+  -webkit-app-region: drag;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+/* 模式指示 */
+.mode-indicator {
+  font-size: 14px;
+  letter-spacing: 4px;
+  color: #888;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+.mode-indicator.focus { color: #e94560; }
+.mode-indicator.break { color: #4ecca3; }
+
+/* 计时数字 */
+.timer {
+  font-size: 96px;
+  font-weight: 200;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 4px;
+  color: #fff;
+}
+
+/* 按钮组 */
+.controls {
+  display: flex;
+  gap: 24px;
+  -webkit-app-region: no-drag;
+}
+
+.btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: 2px solid #444;
+  background: transparent;
+  color: #ccc;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+.btn:hover {
+  border-color: #888;
+  color: #fff;
+}
+.btn:active {
+  transform: scale(0.95);
+  background: rgba(255,255,255,0.05);
+}
+
+/* 完成计数 */
+.count {
+  font-size: 12px;
+  color: #666;
+  letter-spacing: 2px;
+}
+.count span {
+  color: #e94560;
+  font-weight: 600;
+}
